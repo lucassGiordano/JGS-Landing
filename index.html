@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logistics by JGS | China to Argentina imports, door to door</title>
+<meta name="description" content="One platform for supplier sourcing, freight, customs and delivery. Import from China to Argentina with custom quotes and live tracking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<!-- fontawesome free, used for every icon on the site -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <!-- logo slot. suggested size 160 x 40 px on desktop, 120 x 32 px on mobile.
+         left aligned, vertically centered. replace the placeholder div with an img or inline svg.
+         keep the anchor so the logo links to the top of the page. -->
+    <a class="logo-slot" href="#hero" aria-label="Logistics by JGS home">
+      <img class="logo-slot__mark" src="images/logo-mark.svg" width="40" height="40" alt=""><span class="logo-slot__txt">Logistics <em>by JGS</em></span>
+    </a>
+
+    <nav class="nav__menu" aria-label="Main">
+      <div class="nav__item">
+        <button class="nav__btn" data-menu="solutions" aria-expanded="false">Solutions <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mega glass" id="menu-solutions">
+          <a href="#services" data-service="0"><span class="thumb"><i class="fa-solid fa-box-open"></i></span><b>Simplified Regime</b><small>Courier up to 50 kg</small></a>
+          <a href="#services" data-service="1"><span class="thumb"><i class="fa-solid fa-ship"></i></span><b>General Regime</b><small>Formal import, no limits</small></a>
+          <a href="#services" data-service="2"><span class="thumb"><i class="fa-solid fa-boxes-packing"></i></span><b>Import Pool</b><small>Shared LCL and FCL cargo</small></a>
+          <a href="#services" data-service="3"><span class="thumb"><i class="fa-solid fa-industry"></i></span><b>Supplier Sourcing</b><small>Find and vet factories</small></a>
+        </div>
+      </div>
+      <div class="nav__item">
+        <button class="nav__btn" data-menu="how" aria-expanded="false">How It Works <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mega glass" id="menu-how">
+          <a href="five-step-process.html"><span class="thumb"><i class="fa-solid fa-route"></i></span><b>Five step process</b><small>From account to delivery</small></a>
+          <a href="#demo"><span class="thumb"><i class="fa-solid fa-satellite-dish"></i></span><b>Live shipment demo</b><small>No sign up needed</small></a>
+          <a href="fragmented-vs-centralized.html"><span class="thumb"><i class="fa-solid fa-code-compare"></i></span><b>Fragmented vs centralized</b><small>See the difference</small></a>
+        </div>
+      </div>
+      <div class="nav__item">
+        <button class="nav__btn" data-menu="company" aria-expanded="false">Company <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mega glass" id="menu-company">
+          <a href="jgs-trade-limited.html"><span class="thumb"><i class="fa-solid fa-building"></i></span><b>JGS Trade Limited</b><small>Registered in Hong Kong</small></a>
+          <a href="scenarios.html"><span class="thumb"><i class="fa-solid fa-chart-simple"></i></span><b>Scenarios</b><small>Results by shipment type</small></a>
+          <a href="support.html"><span class="thumb"><i class="fa-solid fa-headset"></i></span><b>Support and contact</b><small>+54 11 2785 5921</small></a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="nav__cta">
+      <a class="btn btn--solid" href="https://wa.me/5491154819087" target="_blank" rel="noopener">Let’s talk</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- hero with interactive dithering canvas -->
+<section class="hero hero--island" id="hero">
+  <canvas id="dither" aria-hidden="true"></canvas>
+  <div class="hero__fallback" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__panel">
+    <p class="eyebrow eyebrow--inv">China to Argentina, door to door</p>
+    <h1>Import from China without the <em>logistics headache.</em></h1>
+    <p class="hero__sub">Factory search, freight, customs and local delivery on one platform, with custom quotes and no hidden costs.</p>
+    <div class="hero__cta">
+      <button class="btn btn--light" data-open="contact"><i class="fa-solid fa-paper-plane"></i> Request a quote</button>
+      <a class="btn btn--ghost" href="#demo"><i class="fa-solid fa-play"></i> Try live preview</a>
+    </div>
+  </div></div>
+  <p class="hero__hint" id="hint"><i class="fa-solid fa-hand-pointer"></i> Drag a vehicle, or click the water to make waves</p>
+  <div class="hero__tools" role="group" aria-label="Scene controls">
+    <button id="dispatch-truck" aria-label="Dispatch truck"><i class="fa-solid fa-truck"></i></button>
+    <button id="dispatch-plane" aria-label="Dispatch plane"><i class="fa-solid fa-plane"></i></button>
+    <button id="dispatch-ship" aria-label="Dispatch cargo ship"><i class="fa-solid fa-ship"></i></button>
+  </div>
+</section>
+
+<!-- authority strip -->
+<section class="authority" id="authority">
+  <ul class="facts">
+    <li><i class="fa-solid fa-building-columns"></i><span>Legal entity<br><b>JGS Trade Limited, Hong Kong</b></span></li>
+    <li><i class="fa-solid fa-headset"></i><span>Direct support<br><b>Buenos Aires, Argentina</b></span></li>
+    <li><i class="fa-solid fa-boxes-stacked"></i><span>Modes<br><b>LCL, FCL, courier, sourcing</b></span></li>
+  </ul>
+  <div class="marquee" aria-label="Sectors we ship for">
+    <div class="marquee__track">
+      <span>Consumer electronics</span><span>Apparel and textiles</span><span>Home goods</span><span>Auto parts</span><span>Beauty and personal care</span><span>Tools and hardware</span><span>Toys and gifts</span><span>Packaging</span>
+      <span>Consumer electronics</span><span>Apparel and textiles</span><span>Home goods</span><span>Auto parts</span><span>Beauty and personal care</span><span>Tools and hardware</span><span>Toys and gifts</span><span>Packaging</span>
+    </div>
+  </div>
+</section>
+
+<!-- impact grid -->
+<section class="impact">
+  <div class="wrap grid4">
+    <div><strong>4</strong><p>services covering sourcing, freight, customs and delivery</p></div>
+    <div><strong>1</strong><p>platform and one partner from factory floor to your door</p></div>
+    <div><strong>50<small>kg</small></strong><p>per package under the simplified regime</p></div>
+    <div><strong>0</strong><p>hidden costs. Every quote is built for your cargo</p></div>
+  </div>
+</section>
+
+<!-- 01 services -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <p class="eyebrow">01 / Services</p>
+    <h2>Four ways to bring cargo <em>home.</em></h2>
+    <p class="lead">This is a shipment management platform, not a retail store. Pick the service that fits your volume.</p>
+    <div class="tabs" role="tablist" id="svc-tabs"></div>
+    <div class="svc glass-light" id="svc-panel" aria-live="polite"></div>
+    <div class="table-wrap">
+      <table class="cmp">
+        <thead><tr><th>Service</th><th>Size</th><th>Best for</th><th>Includes</th></tr></thead>
+        <tbody>
+          <tr><td>Simplified Regime</td><td>Up to 50 kg</td><td>Samples, small lots, first imports</td><td>Pickup, simple customs, tracking, delivery</td></tr>
+          <tr><td>General Regime</td><td>No limit</td><td>Established importers</td><td>Sea or air freight, cargo insurance, formal paperwork, customs broker</td></tr>
+          <tr><td>Import Pool</td><td>Shared container</td><td>Mid size importers</td><td>LCL or FCL, unified clearance, local distribution</td></tr>
+          <tr><td>Supplier Sourcing</td><td>Before shipping</td><td>Buyers without a factory</td><td>Factory search, MOQ talks, samples, quality check</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 02 process -->
+<section class="sec sec--dark" id="process">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow eyebrow--inv">02 / How it works</p>
+      <h2>Five steps, one <em>platform.</em></h2>
+      <p class="lead">Select a step to see what happens and who does it.</p>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div class="stage glass" id="step-detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 03 live demo -->
+<section class="sec" id="demo">
+  <div class="wrap">
+    <p class="eyebrow">03 / Live preview</p>
+    <h2>Try a shipment. <em>No sign up.</em></h2>
+    <p class="lead">Choose a mode, then move the cargo through each stage and watch the customer notifications appear.</p>
+    <div class="demo">
+      <div class="panel">
+        <div class="panel__bar">
+          <span class="chip">Shipment JGS-2048</span>
+          <div class="seg" role="group" aria-label="Transport mode">
+            <button class="is-on" data-mode="air"><i class="fa-solid fa-plane"></i> Air</button>
+            <button data-mode="sea"><i class="fa-solid fa-ship"></i> Sea</button>
+          </div>
+        </div>
+        <div class="route">
+          <span>Shenzhen, CN</span><div class="route__line"><i class="fa-solid fa-plane" id="route-icon"></i><div class="route__fill" id="route-fill"></div></div><span>Buenos Aires, AR</span>
+        </div>
+        <ul class="stages" id="stages"></ul>
+        <div class="panel__foot">
+          <button class="btn btn--solid" id="adv"><i class="fa-solid fa-forward-step"></i> Advance stage</button>
+          <button class="btn btn--line" id="auto"><i class="fa-solid fa-play"></i> Auto play</button>
+          <button class="btn btn--line" id="reset"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+          <span class="eta" id="eta"></span>
+        </div>
+      </div>
+      <div class="phone">
+        <p class="eyebrow">Customer notifications</p>
+        <ul class="feed" id="feed" aria-live="polite"><li class="feed__empty">Advance a stage to see the first alert.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 compare -->
+<section class="sec sec--tint" id="compare">
+  <div class="wrap">
+    <p class="eyebrow">04 / Comparison</p>
+    <h2>Fragmented or <em>centralized.</em></h2>
+    <div class="vs">
+      <div class="vs__col vs__col--bad">
+        <h3>Doing it the traditional way</h3>
+        <ul>
+          <li><i class="fa-solid fa-xmark"></i> Separate agents for factory, freight, customs and delivery</li>
+          <li><i class="fa-solid fa-xmark"></i> Paperwork spread across emails and chats</li>
+          <li><i class="fa-solid fa-xmark"></i> Fees that surface after the cargo ships</li>
+          <li><i class="fa-solid fa-xmark"></i> No single view of where your cargo is</li>
+        </ul>
+      </div>
+      <div class="vs__col vs__col--good">
+        <h3>Doing it with Logistics by JGS</h3>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> One bridge from factory to your address</li>
+          <li><i class="fa-solid fa-check"></i> Documents and status in one account</li>
+          <li><i class="fa-solid fa-check"></i> Custom quote before any work begins</li>
+          <li><i class="fa-solid fa-check"></i> Unified live tracking and alerts</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 scenarios -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <p class="eyebrow">05 / Scenarios</p>
+    <h2>Pick the case that looks <em>like yours.</em></h2>
+    <p class="lead">Illustrative scenarios, not guarantees. Final figures depend on product, duties and space.</p>
+    <div class="cards3">
+      <article class="case"><i class="fa-solid fa-store"></i><strong>1 package</strong><h3>First order for a new shop</h3><p>Samples ship under the simplified regime with tracking from pickup to your door.</p></article>
+      <article class="case"><i class="fa-solid fa-people-group"></i><strong>1 container, shared</strong><h3>Three buyers, one shipment</h3><p>Import Pool splits freight and clearance so each buyer pays for their own share.</p></article>
+      <article class="case"><i class="fa-solid fa-magnifying-glass-location"></i><strong>1 vetted factory</strong><h3>An idea without a supplier</h3><p>Sourcing finds real factories, negotiates MOQ and inspects before shipping.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ready for your first <em>quote.</em></h2>
+    <button class="btn btn--light" data-open="contact"><i class="fa-brands fa-whatsapp"></i> Send us a message</button>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="footer"><div class="wrap fgrid"><div class="fbrand"><a class="fbrand__logo" href="index.html"><img src="images/logo-mark-light.svg" width="36" height="36" alt=""><span>Logistics <em>by JGS</em></span></a><p>Logistics by JGS is a trade name operated by JGS Trade Limited.</p><button class="btn btn--light" data-open="contact">Request a quote</button></div><div><h4>Services</h4><a href="#services" data-service="0">Simplified Regime</a><a href="#services" data-service="1">General Regime</a><a href="#services" data-service="2">Import Pool</a><a href="#services" data-service="3">Supplier Sourcing</a></div><div><h4>Company</h4><a href="five-step-process.html">How it works</a><a href="scenarios.html">Scenarios</a><a href="fragmented-vs-centralized.html">Comparison</a><a href="jgs-trade-limited.html">JGS Trade Limited</a><a href="support.html">Support</a></div><div><h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="shipping-refund.html">Shipping &amp; Refund Policy</a><a href="privacy.html">Privacy Policy</a></div><div><h4>Contact</h4><a href="mailto:jgsourcingylogistics@gmail.com">jgsourcingylogistics@gmail.com</a><a href="tel:+541127855921">+54 11 2785 5921</a><address class="faddr">Unit D18, 3/F, Wong King Industrial Building, No. 2-4 Tai Yau Street, San Po Kong, Hong Kong</address></div></div><div class="fbar"><p>JGS Trade Limited &middot; Company Registration No. 80640804 &middot; Hong Kong<br>Unit D18, 3/F, Wong King Industrial Building, No. 2-4 Tai Yau Street, San Po Kong, Hong Kong</p><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></div></footer>
+
+<!-- contact modal, sends the message straight to WhatsApp -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__box glass-light" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal__x" id="close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h3 id="m-title">Send us a message</h3>
+    <form id="form-quick" novalidate>
+      <div class="row2">
+        <div class="field"><label for="q-name">Full name</label><input id="q-name" name="name" autocomplete="name"><span class="err"></span></div>
+        <div class="field"><label for="q-co">Company (optional)</label><input id="q-co" name="company" autocomplete="organization"><span class="err"></span></div>
+      </div>
+      <div class="field"><label for="q-msg">Message</label><textarea id="q-msg" name="message" placeholder="What do you want to import, from where, and by when"></textarea><span class="err"></span></div>
+      <button class="btn btn--solid btn--full" type="submit"><i class="fa-brands fa-whatsapp"></i> Send message</button>
+      <p class="form-msg" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<script src="hero3d.js"></script>
+</body>
+</html>

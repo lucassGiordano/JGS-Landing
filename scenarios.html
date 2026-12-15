@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenarios | Logistics by JGS</title>
+<meta name="description" content="Four import scenarios from China to Argentina, by importer size and service: simplified regime, import pool, general regime and supplier sourcing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="scenarios" data-scene="scale">
+<!-- logo slot and navbar are injected by script.js in the chrome function. suggested logo size 160 by 40 px on desktop, 120 by 32 px on mobile. -->
+<main>
+<section class="hero hero--sub" id="hero">
+  <canvas id="dither" aria-hidden="true"></canvas><div class="hero__fallback" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__panel">
+    <p class="eyebrow eyebrow--inv">Scenarios</p>
+    <h1>From one parcel to a <em>full container.</em></h1>
+    <p class="hero__sub">Four ways importers use Logistics by JGS, by size of operation and type of service. Find the one that looks like your next shipment.</p>
+  </div></div>
+  <p class="hero__hint" id="hint"><i class="fa-solid fa-hand-pointer"></i> Click to drop more cargo on the belt</p>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Explore by importer</p>
+    <h2>Pick your <em>profile.</em></h2>
+    <p class="lead">These are illustrative scenarios, not guarantees. Figures describe what the service is designed to achieve. Your quote will depend on your product, duties and space.</p>
+    <div class="tabs" role="group" aria-label="Filter scenarios">
+      <button class="is-on" data-filter="all">All scenarios</button>
+      <button data-filter="starter"><i class="fa-solid fa-box-open"></i> Entrepreneur</button>
+      <button data-filter="brand"><i class="fa-solid fa-boxes-packing"></i> Growing brand</button>
+      <button data-filter="company"><i class="fa-solid fa-ship"></i> Established importer</button>
+      <button data-filter="product"><i class="fa-solid fa-industry"></i> New product</button>
+    </div>
+
+    <article class="scn" data-kind="starter">
+      <header><div><p class="eyebrow">Simplified Regime, up to 50 kg</p><h3>An entrepreneur launches a first product line</h3></div><span class="chip">Courier</span></header>
+      <dl>
+        <dt>Starting point</dt><dd>A small online shop with a supplier chosen, a first order of about 40 kg and no importer experience.</dd>
+        <dt>Challenge</dt><dd>Not knowing how to clear goods or who to trust with a first shipment.</dd>
+        <dt>JGS solution</dt><dd>Simplified Regime: pickup in China, simplified customs handling and delivery to the shop, all from one account.</dd>
+      </dl>
+      <ol class="flow"><li>Create account</li><li>Declare cargo</li><li>Receive quote</li><li>Pickup in China</li><li>Customs</li><li>Delivery</li></ol>
+      <div class="kpis"><div><strong>1</strong><small>point of contact</small></div><div><strong>50 kg</strong><small>package limit</small></div><div><strong>Live</strong><small>tracking to the door</small></div></div>
+    </article>
+
+    <article class="scn" data-kind="brand">
+      <header><div><p class="eyebrow">Import Pool, LCL and FCL</p><h3>A growing brand lowers its cost per unit</h3></div><span class="chip">Shared cargo</span></header>
+      <dl>
+        <dt>Starting point</dt><dd>A brand that imports regularly but does not fill a container on its own.</dd>
+        <dt>Challenge</dt><dd>High freight cost per unit and slow, uncertain arrangements to share space.</dd>
+        <dt>JGS solution</dt><dd>Import Pool groups its goods with other clients in a shared or full container, clears them together and distributes in Argentina.</dd>
+      </dl>
+      <ol class="flow"><li>Declare volume</li><li>Join a pool</li><li>Consolidate in origin</li><li>Sea freight</li><li>Unified clearance</li><li>Local distribution</li></ol>
+      <div class="kpis"><div><strong>Shared</strong><small>freight cost</small></div><div><strong>1</strong><small>unified customs process</small></div><div><strong>Lower</strong><small>cost per unit</small></div></div>
+    </article>
+
+    <article class="scn" data-kind="company">
+      <header><div><p class="eyebrow">General Regime, formal import</p><h3>An established company imports continuous volume</h3></div><span class="chip">No limits</span></header>
+      <dl>
+        <dt>Starting point</dt><dd>An importer moving large, repeated volumes by sea or air.</dd>
+        <dt>Challenge</dt><dd>Keeping freight, insurance, formal paperwork and clearance aligned across many shipments.</dd>
+        <dt>JGS solution</dt><dd>General Regime: freight by sea or air, cargo insurance, formal documentation and direct coordination with a customs broker.</dd>
+      </dl>
+      <ol class="flow"><li>Request quote</li><li>Formal paperwork</li><li>Freight and insurance</li><li>Broker coordination</li><li>Release</li><li>Delivery</li></ol>
+      <div class="kpis"><div><strong>0</strong><small>weight or volume limit</small></div><div><strong>Insured</strong><small>cargo in transit</small></div><div><strong>1</strong><small>platform for every shipment</small></div></div>
+    </article>
+
+    <article class="scn" data-kind="product">
+      <header><div><p class="eyebrow">Supplier Sourcing</p><h3>A business builds a product from scratch</h3></div><span class="chip">Before shipping</span></header>
+      <dl>
+        <dt>Starting point</dt><dd>An idea and a target price, with no factory to buy from.</dd>
+        <dt>Challenge</dt><dd>Finding real manufacturers, comparing offers and avoiding quality surprises.</dd>
+        <dt>JGS solution</dt><dd>We search and validate factories, negotiate price and MOQ, coordinate samples, inspect before shipment and follow production, then ship the goods.</dd>
+      </dl>
+      <ol class="flow"><li>Sourcing request</li><li>Factory shortlist</li><li>Samples</li><li>MOQ and price</li><li>Quality check</li><li>Shipment</li></ol>
+      <div class="kpis"><div><strong>Real</strong><small>factories, validated</small></div><div><strong>Before</strong><small>shipment quality check</small></div><div><strong>1</strong><small>partner from idea to door</small></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="cta-band"><div class="wrap">
+  <h2>Describe your cargo, get a <em>custom quote.</em></h2>
+  <button class="btn btn--light" data-open="contact"><i class="fa-brands fa-whatsapp"></i> Send us a message</button>
+</div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scenes3d.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and Contact | Logistics by JGS</title>
+<meta name="description" content="Contact the Logistics by JGS team in Buenos Aires. Phone, contact form and answers to common questions about importing from China.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="support" data-scene="radar">
+<!-- logo slot and navbar are injected by script.js in the chrome function. suggested logo size 160 by 40 px on desktop, 120 by 32 px on mobile. -->
+<main>
+<section class="hero hero--sub" id="hero">
+  <canvas id="dither" aria-hidden="true"></canvas><div class="hero__fallback" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__panel">
+    <p class="eyebrow eyebrow--inv">Support and contact</p>
+    <h1>Ask us <em>anything</em> about your import.</h1>
+    <p class="hero__sub">Call the Buenos Aires team or send the form. Tell us what you want to ship and we will answer with next steps.</p>
+  </div></div>
+  <p class="hero__hint" id="hint"><i class="fa-solid fa-hand-pointer"></i> Click the radar to ping a new unit</p>
+</section>
+
+<section class="sec">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">01 / Direct channels</p>
+      <h2>Talk to a <em>person.</em></h2>
+      <div class="cards-v">
+        <div class="info glass-light"><i class="fa-solid fa-phone"></i><div><b>Phone, Buenos Aires</b><br><a href="tel:+541127855921">+54 11 2785 5921</a> &middot; <a href="https://wa.me/5491154819087" target="_blank" rel="noopener">WhatsApp</a></div></div>
+        <div class="info glass-light"><i class="fa-solid fa-clock"></i><div><b>Hours</b><br>Monday to Friday, 9:00 to 18:00, Buenos Aires time</div></div>
+        <div class="info glass-light"><i class="fa-solid fa-reply"></i><div><b>Response time</b><br>Within one business day for form messages</div></div>
+        <div class="info glass-light"><i class="fa-solid fa-building-columns"></i><div><b>Corporate backing</b><br>JGS Trade Limited, registered in Hong Kong</div></div>
+      </div>
+    </div>
+    <div class="cform glass-light">
+      <form id="form-contact" novalidate>
+        <p class="eyebrow">02 / Contact form</p>
+        <div class="row2">
+          <div class="field"><label for="c-name">Full name</label><input id="c-name" name="name" autocomplete="name"><span class="err"></span></div>
+          <div class="field"><label for="c-co">Company or business</label><input id="c-co" name="company" autocomplete="organization"><span class="err"></span></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"><span class="err"></span></div>
+          <div class="field"><label for="c-phone">Phone or WhatsApp (optional)</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"><span class="err"></span></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="c-svc">Service of interest</label>
+            <select id="c-svc" name="service"><option value="">Select one</option><option>Simplified Regime</option><option>General Regime</option><option>Import Pool</option><option>Supplier Sourcing</option><option>General Inquiry</option></select><span class="err"></span></div>
+          <div class="field"><label for="c-wv">Estimated weight or volume (optional)</label><input id="c-wv" name="size" placeholder="Example: 30 kg or 5 CBM"><span class="err"></span></div>
+        </div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" placeholder="What do you want to import, from where, and by when"></textarea><span class="err"></span></div>
+        <button class="btn btn--solid btn--full" type="submit"><i class="fa-brands fa-whatsapp"></i> Send message</button>
+      </form>
+      <div class="sent" id="sent" hidden role="status">
+        <i class="fa-solid fa-circle-check"></i><h3>Message ready</h3><p>WhatsApp opened with your message. Tap send and we will reply within one business day.</p>
+        <button class="btn btn--line" id="again" type="button">Send another message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap">
+    <p class="eyebrow">03 / Frequently asked</p>
+    <h2>Quick <em>answers.</em></h2>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Do you sell products? <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in">No. Logistics by JGS is a shipment management and import platform. You choose the goods, and we manage sourcing, freight, customs and delivery.</div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">How much does shipping cost? <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in">There are no fixed rates. Duties, taxes and space vary by product, so our team sends a custom itemized quote after reviewing your cargo.</div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Which service should I choose? <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in">Packages up to 50 kg fit the Simplified Regime. Larger or continuous volumes fit the General Regime. Import Pool shares a container to cut unit cost, and Supplier Sourcing helps you find a factory first.</div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Do I need an importer registration? <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in">In some simplified regime cases you do not. Tell us about your cargo and we will confirm what applies to you.</div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Can I follow my shipment? <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in">Yes. You can follow your cargo in real time on the platform until it is delivered at your address in Argentina.</div></div></div>
+  </div>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scenes3d.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

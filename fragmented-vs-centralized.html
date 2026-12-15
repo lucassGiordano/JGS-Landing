@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fragmented vs Centralized | Logistics by JGS</title>
+<meta name="description" content="Compare the traditional fragmented way of importing from China with the centralized door to door model of Logistics by JGS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="frag" data-scene="frag">
+<!-- logo slot and navbar are injected by script.js in the chrome function. suggested logo size 160 by 40 px on desktop, 120 by 32 px on mobile. -->
+<main>
+<section class="hero hero--sub" id="hero">
+  <canvas id="dither" aria-hidden="true"></canvas><div class="hero__fallback" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__panel">
+    <p class="eyebrow eyebrow--inv">Fragmented vs centralized</p>
+    <h1>Five agents, or <em>one bridge.</em></h1>
+    <p class="hero__sub">Importing from China the traditional way means coordinating many parties who do not talk to each other. See what changes when everything runs through one platform.</p>
+  </div></div>
+  <p class="hero__hint" id="hint"><i class="fa-solid fa-hand-pointer"></i> Click the left side to add cargo and watch it merge into one lane</p>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Interactive model</p>
+    <h2>Switch the model, watch the <em>numbers move.</em></h2>
+    <p class="lead">Illustrative figures for a typical first sea shipment. Real results depend on your product, route and supplier.</p>
+    <div class="seg" role="group" aria-label="Model"><button data-model="frag" class="is-on">Fragmented</button><button data-model="cent">Centralized with JGS</button></div>
+    <div class="meters" id="meters">
+      <div class="meter" data-k="mid"><span>Intermediaries to coordinate</span><b class="val">0</b><div class="bar"><i></i></div></div>
+      <div class="meter" data-k="fail"><span>Points of failure</span><b class="val">0</b><div class="bar"><i></i></div></div>
+      <div class="meter" data-k="idle"><span>Idle time between handoffs</span><b class="val">0</b><div class="bar"><i></i></div></div>
+      <div class="meter" data-k="vis"><span>Live visibility of your cargo</span><b class="val">0</b><div class="bar"><i></i></div></div>
+    </div>
+    <p class="model-note" id="model-note"></p>
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap">
+    <p class="eyebrow">Flow diagrams</p>
+    <h2>Tangled lines, or <em>a straight one.</em></h2>
+    <div class="diagrams">
+      <figure class="dia draw">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Fragmented flow with many crossing connections">
+          <path class="ln" d="M60 130 L200 40"/><path class="ln" d="M60 130 L200 130"/><path class="ln" d="M60 130 L200 220"/>
+          <path class="ln" d="M200 40 L340 130"/><path class="ln" d="M200 130 L340 40"/><path class="ln" d="M200 220 L340 130"/><path class="ln" d="M200 40 L200 220"/><path class="ln" d="M200 130 L340 220"/>
+          <circle class="nd" cx="60" cy="130" r="26"/><text x="60" y="134">You</text>
+          <circle class="nd" cx="200" cy="40" r="26"/><text x="200" y="44">Factory</text>
+          <circle class="nd" cx="200" cy="130" r="26"/><text x="200" y="134">Freight</text>
+          <circle class="nd" cx="200" cy="220" r="26"/><text x="200" y="224">Broker</text>
+          <circle class="nd" cx="340" cy="40" r="26"/><text x="340" y="44">Carrier</text>
+          <circle class="nd" cx="340" cy="130" r="26"/><text x="340" y="134">Customs</text>
+          <circle class="nd" cx="340" cy="220" r="26"/><text x="340" y="224">Courier</text>
+        </svg>
+        <figcaption>Every party needs its own briefing, its own payment and its own follow up.</figcaption>
+      </figure>
+      <figure class="dia dia--good draw">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Centralized linear flow">
+          <path class="ln" d="M60 130 L200 130"/><path class="ln" d="M200 130 L340 130"/>
+          <circle class="nd" cx="60" cy="130" r="30"/><text x="60" y="134">You</text>
+          <circle class="nd" cx="200" cy="130" r="38"/><text x="200" y="134">JGS</text>
+          <circle class="nd" cx="340" cy="130" r="30"/><text x="340" y="134">Door</text>
+          <text class="sub" x="200" y="200">sourcing, freight, customs, delivery</text>
+        </svg>
+        <figcaption>You talk to one team. They run the factory, freight, customs and last mile behind it.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Point by point</p>
+    <h2>Seven places where the <em>difference shows.</em></h2>
+    <div class="acc is-first"><button class="acc__b" aria-expanded="false">Communication with factories in China <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>Language gaps, time zones and unverified contacts. Specs get lost across chat threads.</div><div class="good"><b>Centralized</b>Our team talks to factories, validates them and keeps one written record of what was agreed.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Quality control at origin <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>You find out about defects after the cargo lands in Argentina, when fixing them is costly.</div><div class="good"><b>Centralized</b>Samples and pre shipment quality control with Supplier Sourcing, before anything is loaded.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">International freight coordination <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>Separate quotes for pickup, export and freight. Gaps between them cause delays.</div><div class="good"><b>Centralized</b>One plan from factory pickup to port or airport, by air, sea, LCL or FCL as fits your cargo.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Customs risks in Argentina <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>Wrong category, missing paperwork or an unclear regime can hold cargo at customs.</div><div class="good"><b>Centralized</b>Documents are prepared with your cargo data and coordinated with a customs broker where the general regime applies.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Dead time between steps <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>Each handoff waits for someone to notice and act.</div><div class="good"><b>Centralized</b>The same team owns the next step, so the cargo does not wait for a new instruction.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Hidden costs <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>Storage, re handling, broker fees and corrections show up after the quote.</div><div class="good"><b>Centralized</b>A custom itemized quote before work starts, with no hidden costs.</div></div></div></div>
+    <div class="acc"><button class="acc__b" aria-expanded="false">Traceability <i class="fa-solid fa-plus"></i></button><div class="acc__p"><div class="acc__in two"><div><b>Fragmented</b>You ask each party where the cargo is and get different answers.</div><div class="good"><b>Centralized</b>Milestone tracking and alerts in one account, from sourcing to delivered.</div></div></div></div>
+  </div>
+</section>
+
+<section class="sec sec--dark">
+  <div class="wrap tabgroup">
+    <p class="eyebrow eyebrow--inv">By importer profile</p>
+    <h2>Which model hurts <em>you</em> most</h2>
+    <div class="tabs">
+      <button data-t="a"><i class="fa-solid fa-box-open"></i> Courier up to 50 kg</button>
+      <button data-t="b"><i class="fa-solid fa-boxes-packing"></i> Import Pool, LCL and FCL</button>
+      <button data-t="c"><i class="fa-solid fa-ship"></i> General Regime</button>
+    </div>
+    <div class="ppanel glass" data-p="a"><h3>Entrepreneurs starting out</h3><p>With small parcels, the fixed work of finding a courier, handling paperwork and tracking costs more time than money. Simplified Regime gives you pickup, simple customs and delivery in one flow.</p></div>
+    <div class="ppanel glass" data-p="b"><h3>Mid size importers</h3><p>You do not fill a container alone, and arranging shared space yourself is slow and uncertain. Import Pool groups your cargo with others, clears it together and distributes it in Argentina to lower your unit cost.</p></div>
+    <div class="ppanel glass" data-p="c"><h3>Established companies</h3><p>Large volumes magnify every gap: a delayed document, a missed insurance step or a late broker. A single coordinated plan keeps freight, insurance, paperwork and clearance aligned.</p></div>
+  </div>
+</section>
+
+<section class="cta-band"><div class="wrap">
+  <h2>Move to the <em>straight line.</em></h2>
+  <button class="btn btn--light" data-open="contact"><i class="fa-brands fa-whatsapp"></i> Send us a message</button>
+</div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scenes3d.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
