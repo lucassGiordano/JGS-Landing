@@ -1,0 +1,9 @@
+// Publicación en Cloudflare (Workers con archivos estáticos): sube la página tal cual, sin build.
+// El nombre tiene que coincidir con el del proyecto en Cloudflare.
+{
+  "name": "jgs-landing",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
